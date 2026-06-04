@@ -1,24 +1,24 @@
-import logo from './logo.svg';
-import './App.css';
+import { Route, Routes } from "react-router-dom";
+import "./App.css";
+import Principal from "./pages/Principal";
+import Experiencia from "./pages/Experiencia";
+import Sumadora from "./pages/Sumadora";
+import Traductor from "./pages/Traductor";
+import TablaMultiplicar from "./pages/TablaMultiplicar";
+import Navbar from "./Navbar";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Principal />} />
+        <Route path="/experiencia" element={<Experiencia />} />
+        <Route path="/sumadora" element={<Sumadora />} />
+        <Route path="/traductor" element={<Traductor />} />
+        <Route path="/tabla-multiplicar" element={<TablaMultiplicar />} />
+      </Routes>
+    </>
   );
 }
 

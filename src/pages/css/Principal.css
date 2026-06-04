@@ -1,0 +1,49 @@
+.encabezado {
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  background-color: #040000;
+  margin: 15px;
+  padding: 23px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.cuerpo {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #ff0000ab;
+  margin: 15px;
+  padding: 23px;
+  border-radius: 25px;
+  text-shadow:
+    2px 2px 0px #7a0000,
+    4px 4px 0px #000000,
+    0px 0px 8px rgba(62, 194, 255, 0.6);
+}
+
+.imagen {
+  display: block;
+  margin: 20px auto;
+  width: 20%;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pie {
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #040000;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 25px;
+  font-weight: bold;
+  text-shadow:
+    1px 1px 0px #7a0000,
+    2px 2px 0px #000000;
+}

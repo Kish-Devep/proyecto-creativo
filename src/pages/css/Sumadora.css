@@ -1,0 +1,13 @@
+.resultado-numero {
+  font-size: 20px;
+  font-weight: bold;
+  color: #48ff00;
+  text-shadow: none;
+  font-weight: bold;
+}
+
+.boton {
+  border-radius: 12px;
+  background-color: #73ff78;
+  border: 2px dashed #ffffff;
+}

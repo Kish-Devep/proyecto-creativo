@@ -1,0 +1,27 @@
+nav {
+  position: fixed;
+  top: -55px;
+  width: 100%;
+  background-color: #040000;
+  padding: 35px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  z-index: 999;
+  transition: top 0.3s ease;
+}
+
+nav:hover {
+  top: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ff0000;
+}
